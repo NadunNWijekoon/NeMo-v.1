@@ -1,6 +1,5 @@
 # NeMo – AI Video & Audio Editing Prototype
 
-![NeMo Banner](https://picsum.photos/seed/nemo-banner/1200/400?blur=2)
 
 **NeMo** is a mobile-first web application prototype for a next-generation, AI-powered video and audio editing tool. Inspired by the simplicity of Canva and the power of professional editing software, NeMo brings intelligent, AI-assisted workflows to creators in a sleek, modern interface.
 
